@@ -5,9 +5,11 @@ import photoExterior from "@/assets/photo-exterior.jpg";
 import photoKado from "@/assets/photo-kado-front.jpg";
 import photoIdu from "@/assets/photo-idu-estate.jpg";
 import photoJahi from "@/assets/photo-jahi-front.jpg";
+import photoGrandeur from "@/assets/photo-grandeur-front.jpg";
 
 const IMAGE_MAP: Record<SunPathCard["image"], string> = {
   jahi: photoJahi,
+  grandeur: photoGrandeur,
   exterior: photoExterior,
   kado: photoKado,
   idu: photoIdu,
@@ -20,6 +22,7 @@ const STAGGER: Record<string, string> = {
   guzape: "lg:translate-y-[130px]",
   kado: "lg:translate-y-[60px]",
   jahi: "lg:translate-y-0",
+  grandeur: "lg:translate-y-[60px]",
   idu: "lg:translate-y-[150px]",
 };
 
@@ -35,6 +38,9 @@ const SunMedallion = ({ id }: { id: string }) => (
     )}
     {id === "jahi" && (
       <span className="h-7 w-7 rounded-full bg-[radial-gradient(circle_at_38%_32%,#ffd75e,#e9a91d)] shadow-[0_0_24px_rgba(233,169,29,.9)]" />
+    )}
+    {id === "grandeur" && (
+      <span className="h-5 w-5 rounded-full bg-gold-400 shadow-[0_0_14px_rgba(233,169,29,.8)]" />
     )}
     {id === "idu" && (
       <span className="h-4 w-4 rounded-full border-2 border-gold-500 bg-white" />
@@ -142,7 +148,7 @@ const SunPathSection = () => (
           />
         </svg>
 
-        <div className="relative grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-5 lg:mb-[170px] lg:grid-cols-4 lg:gap-6 max-md:border-l-2 max-md:border-dashed max-md:border-gold-500/50 max-md:pl-6">
+        <div className="relative grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-5 lg:mb-[170px] lg:grid-cols-5 lg:gap-4 max-md:border-l-2 max-md:border-dashed max-md:border-gold-500/50 max-md:pl-6">
           {SUN_PATH_CARDS.map((card) => (
             <div
               key={card.id}

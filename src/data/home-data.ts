@@ -4,7 +4,7 @@ export interface SunPathCard {
   blurb: string;
   badge: string;
   badgeTone: "delivered" | "selling" | "rising";
-  image: "jahi" | "exterior" | "kado" | "idu";
+  image: "jahi" | "grandeur" | "exterior" | "kado" | "idu";
   flagship: boolean;
   cta: { label: string; to: string };
 }
@@ -39,6 +39,16 @@ export const SUN_PATH_CARDS: SunPathCard[] = [
     image: "jahi",
     flagship: true,
     cta: { label: "PAYMENT PLANS →", to: "/projects#jahi" },
+  },
+  {
+    id: "grandeur",
+    name: "Grandeur Jahi",
+    blurb: "Jahi · 5 units of 5-bed terraces, shell or fully finished",
+    badge: "NOW SELLING",
+    badgeTone: "selling",
+    image: "grandeur",
+    flagship: false,
+    cta: { label: "SEE THE STORY →", to: "/projects#grandeur" },
   },
   {
     id: "idu",

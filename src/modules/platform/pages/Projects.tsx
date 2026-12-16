@@ -1,6 +1,7 @@
 import PageMeta from "@/components/shared/PageMeta";
 import ProjectsHeader from "../components/projects/ProjectsHeader";
 import JahiSection from "../components/projects/JahiSection";
+import GrandeurSection from "../components/projects/GrandeurSection";
 import GuzapeSection from "../components/projects/GuzapeSection";
 import KadoSection from "../components/projects/KadoSection";
 import IduSection from "../components/projects/IduSection";
@@ -12,10 +13,11 @@ export default function Projects() {
     <main>
       <PageMeta
         title="Projects | Zenith Homes and Apartments"
-        description="The Dream Home in Jahi now selling, Zenith Terraces delivered in Guzape, Kado Homes sold, Idu Estate rising: four points on the sun's climb across Abuja."
+        description="The Dream Home and Grandeur Jahi now selling, Zenith Terraces delivered in Guzape, Kado Homes sold, Idu Estate rising: five points on the sun's climb across Abuja."
       />
       <ProjectsHeader />
       <JahiSection />
+      <GrandeurSection />
       <GuzapeSection />
       <KadoSection />
       <IduSection />

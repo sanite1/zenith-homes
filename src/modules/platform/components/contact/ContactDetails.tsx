@@ -32,6 +32,9 @@ const ContactDetails = () => (
               <a href="tel:+2348163243281" className="hover:text-gold-300">
                 0816 324 3281
               </a>
+              <a href="tel:+2349137177121" className="hover:text-gold-300">
+                0913 717 7121
+              </a>
             </div>
           </div>
         </div>

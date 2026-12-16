@@ -1,6 +1,7 @@
 import { PROJECT_CHAPTERS, type ProjectChapter } from "@/data/projects-data";
 import { cn } from "@/lib/utils";
 import photoJahi from "@/assets/photo-jahi-front.jpg";
+import photoGrandeur from "@/assets/photo-grandeur-front.jpg";
 import photoExterior from "@/assets/photo-exterior.jpg";
 import photoKado from "@/assets/photo-kado-front.jpg";
 import photoIdu from "@/assets/photo-idu-estate.jpg";
@@ -10,6 +11,7 @@ const CHAPTER_META: Record<
   { image: string; status: string; tone: "selling" | "delivered" | "rising" }
 > = {
   jahi: { image: photoJahi, status: "Now selling", tone: "selling" },
+  grandeur: { image: photoGrandeur, status: "Now selling", tone: "selling" },
   guzape: { image: photoExterior, status: "Delivered 2025", tone: "delivered" },
   kado: { image: photoKado, status: "Sold", tone: "delivered" },
   idu: { image: photoIdu, status: "Rising", tone: "rising" },
@@ -38,7 +40,7 @@ const ProjectsHeader = () => (
             THE PORTFOLIO
           </div>
           <h1 className="text-[clamp(38px,4.5vw,58px)] leading-[1.08] font-light">
-            Four points on
+            Five points on
             <span className="block font-bold">
               the sun's climb<span className="text-gold-300">.</span>
             </span>
@@ -83,6 +85,7 @@ const ProjectsHeader = () => (
           </svg>
           <span className="absolute top-[172px] left-[68px] h-3.5 w-3.5 rounded-full bg-gold-500" />
           <span className="absolute top-[86px] left-[152px] h-3.5 w-3.5 rounded-full bg-gold-400 shadow-[0_0_10px_rgba(233,169,29,.8)]" />
+          <span className="absolute top-[52px] left-[212px] h-3 w-3 rounded-full bg-gold-400 shadow-[0_0_10px_rgba(233,169,29,.8)]" />
           <span className="absolute top-[38px] left-[268px] h-9 w-9 rounded-full bg-[radial-gradient(circle_at_38%_32%,#ffd75e,#e9a91d)] shadow-[0_0_36px_rgba(255,215,94,.9)]" />
           <span className="absolute top-[16px] left-[318px] text-[10.5px] font-bold tracking-[0.26em] text-gold-300">
             THE ZENITH
@@ -95,7 +98,7 @@ const ProjectsHeader = () => (
     </section>
 
     {/* Chapter index cards, cutting out of the header's horizon */}
-    <div className="relative z-10 mx-auto -mt-12 grid max-w-[1168px] grid-cols-1 gap-3.5 px-4 sm:grid-cols-2 sm:px-6 lg:-mt-14 lg:grid-cols-4 lg:gap-4 lg:px-0">
+    <div className="relative z-10 mx-auto -mt-12 grid max-w-[1168px] grid-cols-1 gap-3.5 px-4 sm:grid-cols-2 sm:px-6 lg:-mt-14 lg:grid-cols-5 lg:gap-3 lg:px-0">
       {PROJECT_CHAPTERS.map((chapter, i) => {
         const meta = CHAPTER_META[chapter.id];
         return (

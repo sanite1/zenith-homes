@@ -1,5 +1,5 @@
 export interface ProjectChapter {
-  id: "jahi" | "guzape" | "kado" | "idu";
+  id: "jahi" | "grandeur" | "guzape" | "kado" | "idu";
   chapter: string;
   anchorLabel: string;
   sunLabel: string;
@@ -41,9 +41,32 @@ export const PROJECT_CHAPTERS: ProjectChapter[] = [
     },
   },
   {
+    id: "grandeur",
+    chapter: "CHAPTER 02 · JAHI",
+    anchorLabel: "02 · GRANDEUR · NOW SELLING",
+    sunLabel: "MORNING CLIMB",
+    name: "Grandeur Jahi",
+    tagline: "Five 5-bed terraces, built for grander living.",
+    description:
+      "An exclusive row of five 5-bedroom terraces in Jahi, Abuja: double-height living rooms, warm timber and marble interiors, and balconies behind patterned screens. Buy as a shell carcass and finish it your way, or take it fully finished and simply move in.",
+    tags: [
+      "5 units only",
+      "5-bed terraces",
+      "Shell or fully finished",
+      "Payment plans",
+    ],
+    badge: "NOW SELLING",
+    flagship: true,
+    glance: {
+      heading: "02 · GRANDEUR",
+      blurb: "5-bed terraces · now selling · from ₦270M",
+      ctaLabel: "BOOK A VIEWING →",
+    },
+  },
+  {
     id: "guzape",
-    chapter: "CHAPTER 02 · GUZAPE",
-    anchorLabel: "02 · GUZAPE · DELIVERED",
+    chapter: "CHAPTER 03 · GUZAPE",
+    anchorLabel: "03 · GUZAPE · DELIVERED",
     sunLabel: "SUN AT 100%",
     name: "Zenith Terraces",
     tagline: "Three floors of light, delivered and lived in.",
@@ -53,15 +76,15 @@ export const PROJECT_CHAPTERS: ProjectChapter[] = [
     badge: "SUN RISEN · DELIVERED 2025",
     flagship: false,
     glance: {
-      heading: "02 · GUZAPE",
+      heading: "03 · GUZAPE",
       blurb: "4-bed terraces · delivered 2025 · fully occupied",
       ctaLabel: "JOIN THE WAITLIST →",
     },
   },
   {
     id: "kado",
-    chapter: "CHAPTER 03 · KADO",
-    anchorLabel: "03 · KADO · SOLD",
+    chapter: "CHAPTER 04 · KADO",
+    anchorLabel: "04 · KADO · SOLD",
     sunLabel: "HIGH NOON",
     name: "Kado Homes",
     tagline: "One fully detached duplex at the sun's height.",
@@ -71,15 +94,15 @@ export const PROJECT_CHAPTERS: ProjectChapter[] = [
     badge: "SOLD",
     flagship: true,
     glance: {
-      heading: "03 · KADO",
+      heading: "04 · KADO",
       blurb: "Fully detached 7-bed duplex · sold",
       ctaLabel: "SEE THE STORY →",
     },
   },
   {
     id: "idu",
-    chapter: "CHAPTER 04 · IDU",
-    anchorLabel: "04 · IDU · RISING",
+    chapter: "CHAPTER 05 · IDU",
+    anchorLabel: "05 · IDU · RISING",
     sunLabel: "ON THE HORIZON",
     name: "Idu Estate",
     tagline: "Family homes rising with the morning.",
@@ -89,7 +112,7 @@ export const PROJECT_CHAPTERS: ProjectChapter[] = [
     badge: "ON THE HORIZON · RISING",
     flagship: false,
     glance: {
-      heading: "04 · IDU",
+      heading: "05 · IDU",
       blurb: "Family duplexes · rising · early-bird plot priority",
       ctaLabel: "REGISTER INTEREST →",
     },
@@ -118,6 +141,23 @@ export const JAHI_PRICING: JahiPricingOption[] = [
     price: "₦300M",
     note: "Move-in ready, keys in hand",
     planLines: ["12-month payment plan"],
+  },
+];
+
+export const GRANDEUR_PRICING: JahiPricingOption[] = [
+  {
+    id: "carcass",
+    label: "SHELL CARCASS",
+    price: "₦270M",
+    note: "Finish it your way",
+    planLines: ["Payment plans available"],
+  },
+  {
+    id: "finished",
+    label: "FULLY FINISHED",
+    price: "₦330M",
+    note: "Move-in ready, keys in hand",
+    planLines: ["Payment plans available"],
   },
 ];
 

@@ -21,7 +21,7 @@ export interface SiteContact {
 }
 
 export const SITE_CONTACT: SiteContact = {
-  phones: ["0814 662 8362", "0816 324 3281"],
+  phones: ["0814 662 8362", "0816 324 3281", "0913 717 7121"],
   emails: ["Info@zenithhomesafrica.com", "Sales@zenithhomesafrica.com"],
   address: ["No 3 Hamza Sakwa Cl,", "Guzape, Abuja, Nigeria"],
   hours: ["Mon to Sat · 9am to 5pm", "Site visits by appointment"],
