@@ -25,7 +25,7 @@ export const DISTRICT_CARDS: DistrictCard[] = [
     id: "jahi",
     district: "JAHI",
     title: "The Dream Home · now selling",
-    blurb: "4 units of 4-bed terraces · shell ₦230M · finished ₦280M",
+    blurb: "4 units of 4-bed terraces · shell ₦240M · finished ₦300M",
     tone: "selling",
   },
   {

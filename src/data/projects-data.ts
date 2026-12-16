@@ -36,7 +36,7 @@ export const PROJECT_CHAPTERS: ProjectChapter[] = [
     flagship: true,
     glance: {
       heading: "01 · JAHI",
-      blurb: "4-bed terraces · now selling · from ₦230M",
+      blurb: "4-bed terraces · now selling · from ₦240M",
       ctaLabel: "BOOK A VIEWING →",
     },
   },
@@ -108,14 +108,14 @@ export const JAHI_PRICING: JahiPricingOption[] = [
   {
     id: "carcass",
     label: "SHELL CARCASS",
-    price: "₦230M",
+    price: "₦240M",
     note: "With exterior finish",
     planLines: ["30% down payment", "Balance within 10 months"],
   },
   {
     id: "finished",
     label: "FULLY FINISHED",
-    price: "₦280M",
+    price: "₦300M",
     note: "Move-in ready, keys in hand",
     planLines: ["12-month payment plan"],
   },
