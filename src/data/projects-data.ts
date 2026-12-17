@@ -149,15 +149,15 @@ export const GRANDEUR_PRICING: JahiPricingOption[] = [
     id: "carcass",
     label: "SHELL CARCASS",
     price: "₦270M",
-    note: "Finish it your way",
-    planLines: ["Payment plans available"],
+    note: "With exterior finish",
+    planLines: ["30% down payment", "Balance within 10 months"],
   },
   {
     id: "finished",
     label: "FULLY FINISHED",
     price: "₦330M",
     note: "Move-in ready, keys in hand",
-    planLines: ["Payment plans available"],
+    planLines: ["12-month payment plan"],
   },
 ];
 
