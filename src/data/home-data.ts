@@ -48,7 +48,7 @@ export const SUN_PATH_CARDS: SunPathCard[] = [
     badgeTone: "selling",
     image: "grandeur",
     flagship: false,
-    cta: { label: "SEE THE STORY →", to: "/projects#grandeur" },
+    cta: { label: "PAYMENT PLANS →", to: "/projects#grandeur" },
   },
   {
     id: "idu",
